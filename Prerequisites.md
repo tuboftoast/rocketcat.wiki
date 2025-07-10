@@ -11,21 +11,25 @@ RocketCat requires the following Python packages:
 1. Pandas
    A powerful data analysis and manipulation tool, ideal for working with structured data such as tables and time series.
    Installation:
+
    pip install pandas
 
 2. NumPy
    A fundamental package for numerical computations in Python. It provides support for large, multi-dimensional arrays and matrices.
    Installation:
+
    pip install numpy
 
 3. Matplotlib
    A comprehensive library for creating static, animated, and interactive visualizations.
    Installation:
+
    pip install matplotlib
 
 4. Kivy
    An open-source Python framework for developing multitouch applications with a natural user interface. RocketCat uses Kivy for its GUI.
    Installation:
+
    pip install kivy
 
 Install All at Once
@@ -39,7 +43,9 @@ Tips
 ----
 
 - It's recommended to use a virtual environment to avoid conflicts between dependencies:
+
   python -m venv rocketcat-env
+
   source rocketcat-env/bin/activate  # On Windows: rocketcat-env\Scripts\activate
 
 - Ensure you are using Python 3.7+ for compatibility, especially with Kivy.
