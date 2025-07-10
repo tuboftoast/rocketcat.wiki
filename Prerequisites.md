@@ -1,4 +1,4 @@
-RocketCat: Prerequisite Installation Guide
+Prerequisite Installation Guide
 ==========================================
 
 This guide outlines the required Python libraries and modules to run RocketCat successfully.
