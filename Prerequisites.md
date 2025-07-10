@@ -3,6 +3,10 @@ Prerequisite Installation Guide
 
 This guide outlines the required Python libraries and modules to run RocketCat successfully.
 
+If you don't already have Python installed on your computer, please follow this guide: 
+
+https://wiki.python.org/moin/BeginnersGuide/Download
+
 Dependencies
 ------------
 
