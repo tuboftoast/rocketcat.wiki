@@ -1,1 +1,1 @@
-coming soon
+RocketCat Installation Guide
