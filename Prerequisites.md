@@ -12,6 +12,8 @@ Dependencies
 
 RocketCat requires the following Python packages:
 
+Enter the commands "pip install ___" into the windows command prompt to install each package. 
+
 1. Pandas
    A powerful data analysis and manipulation tool, ideal for working with structured data such as tables and time series.
    Installation:
