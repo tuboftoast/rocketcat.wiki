@@ -19,6 +19,10 @@ One you have the repository cloned onto your personal computer, you must now con
 
 To do this, you must open the file "RocketCat.py" and edit the lines "Folder_Path" and "Save_Path". These are simply the locations that the csv files generated from the program will be stored. "Folder_Path" is the input values, while "Save_Path" is the data generated from the program".
 
+Here is the folder path you will need to edit:
+
+Folder_Path = "C:\\Users\\josef\\OneDrive\\Documents\\RocketCat\\data\\Configs\\"
+
 Final Step - Pray to the Omnissiah. 
 ------------------------------------
 
